@@ -1,0 +1,7 @@
+# Local database details: never committed
+config.properties
+
+# NetBeans build output and per-user settings
+build/
+dist/
+nbproject/private/
